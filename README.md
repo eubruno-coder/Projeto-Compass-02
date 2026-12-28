@@ -9,6 +9,20 @@
 
 ---
 
+## Navegação
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Arquitetura](#arquitetura)
+- [Componentes principais](#componentes-principais)
+- [Estrutura do projeto](#estrutura-do-projeto)
+- [Segurança](#seguranca)
+- [Documentação](#documentacao)
+- [Objetivos de aprendizagem](#objetivos-de-aprendizagem)
+- [Roadmap](#roadmap)
+- [Status](#status)
+
+---
+
 ## Sobre o projeto
 
 O **Projeto Compass 02** documenta a construção de um ambiente AWS para hospedar uma aplicação WordPress de forma estruturada, utilizando serviços gerenciados e componentes de infraestrutura distribuídos em sub-redes públicas e privadas.
