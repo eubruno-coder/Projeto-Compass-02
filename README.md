@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="COMPASS 02 — WORDPRESS ON AWS" width="100%"></p>
+
 # ☁️ Projeto Compass 02 — WordPress em AWS
 
 > Laboratório de arquitetura AWS para execução conteinerizada de WordPress com rede segmentada, banco gerenciado, armazenamento persistente, balanceamento e automação de infraestrutura.
@@ -21,7 +23,36 @@
 - [Roadmap](#roadmap)
 - [Status](#status)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Registros visuais do laboratório
+
+As capturas abaixo são arquivos já versionados neste repositório e documentam componentes da implementação.
+
+![Instâncias EC2](Images/EC2.png)
+![Load Balancer](Images/LoadBalancer.png)
+![Amazon RDS](Images/RDS.png)
+
+> Diagrama conceitual da arquitetura documentada. Consulte as capturas para evidências visuais dos componentes.
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart TB
+  U["Internet / usuários"] --> ALB["Application Load Balancer"]
+  subgraph VPC["Amazon VPC"]
+    ALB --> EC2["EC2 · Ubuntu · Docker"]
+    EC2 --> EFS["Amazon EFS · arquivos persistentes"]
+    EC2 --> RDS["Amazon RDS · MySQL"]
+    NAT["NAT Gateway"] -. saída .-> EC2
+  end
+```
+
+---
+
 
 ## Sobre o projeto
 
